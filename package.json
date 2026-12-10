@@ -16,11 +16,11 @@
     "snapshot:f1": "tsx scripts/snapshot-openf1.ts"
   },
   "dependencies": {
-    "@openuidev/lang-core": "1.0.0",
+    "@openuidev/lang-core": "1.3.0",
     "@openuidev/react-headless": "0.18.0",
-    "@openuidev/react-lang": "1.0.0",
+    "@openuidev/react-lang": "1.3.0",
     "@openuidev/react-ui": "0.18.1",
-    "@openuidev/server": "0.3.0",
+    "@openuidev/server": "0.8.0",
     "flag-icons": "^7.5.0",
     "next": "16.4.0",
     "openai": "^7.32.0",
