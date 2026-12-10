@@ -8,7 +8,7 @@
 //
 // The prompt has five parts: who the agent is and how it talks, where its data comes from,
 // the components it composes with, how an answer is laid out, and the house style.
-import { generateSystemPrompt } from "@openuidev/lang-core";
+import { generateSystemPrompt } from "@openuidev/server";
 import spec from "../generated/spec.json";
 
 export interface PromptContext {
